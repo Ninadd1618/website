@@ -1,0 +1,26 @@
+const quotes = [
+  "You are my favorite person ❤️",
+  "Forever starts with you ❤️",
+  "Every moment with you matters ❤️",
+  "You make life beautiful ❤️",
+  "My happy place is with you ❤️",
+  "I love you Bachha ❤️",
+  "I love you Shona ❤️",
+  "I love you Pillu ❤️",
+  "I love you Cutiepie ❤️",
+  "I love you My Maalkin ❤️",
+  "I love you Ranisaheba ❤️",
+  "I love you Princess ❤️",
+  "I love you Queen ❤️",
+  "I love you Life ❤️",
+  "I love you World ❤️",
+  "I love you Zindagi ❤️",
+  "I love you Babyy ❤️",
+  "I love you My Goddess ❤️",
+  "I love you Beautifulll ❤️",
+  "I love you Gorgeous woman ❤️",
+  "I love you My Woman ❤️",
+  "Te Amo Tambein ❤️",
+];
+
+export default quotes;
